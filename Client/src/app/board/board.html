@@ -1,0 +1,11 @@
+<h2>לוח משימות:</h2>
+<div>
+  @for (task of tasks(); track task.id) {
+    <app-task [task]="task"></app-task>
+  }
+</div>
+
+
+@if (completed()) {
+  <p>כל הכבוד! סיימת את כל המשימות 🥳</p>
+}
