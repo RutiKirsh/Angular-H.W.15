@@ -1,0 +1,9 @@
+<button (click)="start()">התחל</button>
+
+<div class="numbers">
+  <div class="number">
+    {{number$ | async}}
+  </div>
+</div>
+
+<button (click)="stop()">עצור</button>
